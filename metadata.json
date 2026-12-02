@@ -1,0 +1,6 @@
+{
+  "name": "FacultyConnect",
+  "description": "Smart Faculty Availability & Campus Connect System with real-time schedules, interactive campus map, and appointment booking.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
